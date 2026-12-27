@@ -138,7 +138,7 @@ Optimized MongoDB indexes for all frequently queried fields:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/Ecommerce-Back-End-Nest.Js.git
+   git clone https://github.com/Zeyad-Mohamed1/Ecommerce-Back-End-Nest.Js.git
    cd Ecommerce-Back-End-Nest.Js
    ```
 
